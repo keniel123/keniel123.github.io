@@ -1,30 +1,28 @@
 # keniel123.github.io
 
-Personal academic website of **Keniel Peart** — PhD researcher in AI at the University of Southampton (computer vision, 3D human motion modelling, radar sensing).
+Personal site of **Keniel Peart**, PhD researcher in AI at the University of Southampton.
+Served at <https://keniel123.github.io>.
 
-Built with [Jekyll](https://jekyllrb.com/) on the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template, hosted on GitHub Pages.
-
-## Structure
+A single static page with no build step: plain HTML, CSS and a little JavaScript for the
+light/dark toggle. `.nojekyll` tells GitHub Pages to serve the files as they are.
 
 | Path | Content |
 | --- | --- |
-| `_config.yml` | Site settings, author profile, sidebar links |
-| `_pages/` | About (home), Research, CV, and the archive pages |
-| `_publications/` | One Markdown file per publication |
-| `_talks/` | One file per talk/demonstration |
-| `_teaching/` | One file per teaching role |
-| `_portfolio/` | One file per project (listed as "Projects") |
-| `files/` | Downloadable CV PDF |
-| `images/` | Profile photo and favicons |
-| `_sass/theme/_mint_*.scss` | Site palette (customised to a sage green) |
+| `index.html` | All page content: about, news, research, publications, projects, experience, contact |
+| `assets/css/site.css` | Styles, including the light and dark palettes |
+| `assets/js/site.js` | Theme toggle and active-section highlighting |
+| `assets/img/` | Profile photo and paper figures |
+| `404.html` | Redirects links from the old Academic Pages site to the matching section |
+| `files/` | CV PDF |
+| `images/` | Favicons |
 
-## Local development
+Project pages for individual papers (`/cadence/`, `/pathway-tracing/`) are served from those
+repositories, not from here.
 
-Requires Ruby ≥ 3.x and Bundler:
+## Local preview
 
 ```bash
-bundle install
-bundle exec jekyll serve -l
+python -m http.server 8000
 ```
 
-Then open <http://localhost:4000>. GitHub Pages builds and deploys automatically on push to `master`.
+Then open <http://localhost:8000>.
